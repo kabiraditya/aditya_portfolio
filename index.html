@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aditya Kumar — Cybersecurity and network security professional portfolio." />
+  <meta name="theme-color" content="#080d18" />
+  <title>Aditya Kumar | Cybersecurity Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080d18;--panel:#0e1727;--panel2:#111e31;--line:#20314a;--text:#edf4ff;--muted:#9aabc2;--cyan:#62e6d4;--blue:#70a7ff;--green:#a7f3c1;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#10233b 0,transparent 34%),var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 42px));margin:auto}
+    .nav{position:sticky;top:0;z-index:10;background:#080d18dc;backdrop-filter:blur(16px);border-bottom:1px solid #1b2a40}.navin{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--cyan)}.links{display:flex;gap:25px;color:var(--muted);font-size:12px;font-family:var(--mono)}.links a:hover{color:var(--cyan)}
+    .menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 11px;border-radius:8px}
+    .hero{padding:104px 0 86px;display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center;min-height:620px}
+    .eyebrow{font:12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:1px;background:var(--cyan)}
+    h1{font-size:clamp(44px,7vw,78px);line-height:1.04;letter-spacing:-.065em;margin:22px 0}.gradient{background:linear-gradient(100deg,#f2f7ff 20%,#72e8d6 75%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:17px;color:var(--muted);max-width:660px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{padding:12px 17px;border-radius:8px;border:1px solid var(--line);font-weight:700;font-size:13px;transition:.2s}.btn.primary{background:var(--cyan);color:#06131a;border-color:var(--cyan)}.btn:hover{transform:translateY(-2px);border-color:var(--cyan)}
+    .terminal{background:#0b1422;border:1px solid #263c58;border-radius:14px;box-shadow:0 25px 80px #0008;overflow:hidden;transform:rotate(1deg)}.termbar{height:40px;border-bottom:1px solid #20314a;display:flex;align-items:center;padding:0 14px;gap:7px}.dot{width:8px;height:8px;border-radius:50%;background:#52677f}.termname{font:10px var(--mono);color:#8296b1;margin-left:auto}.termcontent{padding:22px;font:12px/2 var(--mono);color:#a9bad0}.prompt{color:var(--cyan)}.value{color:var(--green)}.cursor{display:inline-block;width:7px;height:14px;background:var(--cyan);vertical-align:middle;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+    section{padding:76px 0;border-top:1px solid #17263a}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:32px}.kicker{font:11px var(--mono);color:var(--cyan);letter-spacing:.14em;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.05em;margin:8px 0 0}.section-note{color:var(--muted);font-size:12px;font-family:var(--mono)}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}.panel{background:linear-gradient(145deg,#101c2e,#0c1524);border:1px solid var(--line);border-radius:13px;padding:25px}.panel p{color:var(--muted);margin:0 0 14px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:18px;background:#0a1321;border:1px solid #1d3049;border-radius:10px}.stat strong{font-size:29px;letter-spacing:-.05em;color:var(--cyan);display:block}.stat span{font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    .timeline{display:grid;gap:15px}.role{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.date{font:11px var(--mono);color:var(--cyan)}.role h3{margin:0;font-size:17px}.company{color:var(--muted);font-size:13px;margin:3px 0 12px}.role ul{margin:0;padding-left:18px;color:var(--muted);font-size:13px}.role li{margin:5px 0}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:20px}.skill .ico{font:18px var(--mono);color:var(--cyan)}.skill h3{font-size:15px;margin:12px 0 8px}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{font:10px var(--mono);padding:5px 8px;border:1px solid #2b405d;border-radius:5px;color:#b7c8df}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.project{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;transition:.2s}.project:hover{transform:translateY(-3px);border-color:#4b7e9a}.project-top{display:flex;justify-content:space-between;color:var(--cyan);font:11px var(--mono)}.project h3{font-size:17px;margin:15px 0 8px}.project p{font-size:13px;color:var(--muted);margin:0 0 15px}
+    .learning{display:grid;grid-template-columns:1fr 1fr;gap:14px}.learn{padding:20px;border:1px solid var(--line);border-radius:10px;background:#0c1625}.learn strong{display:block;font-size:14px}.learn span{font-size:12px;color:var(--muted)}
+    .contact{background:linear-gradient(130deg,#10243a,#0b1524);border:1px solid #29415d;border-radius:15px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact h2{font-size:32px;letter-spacing:-.05em;margin:5px 0}.contact p{color:var(--muted);margin:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:26px 0;color:#71849e;font:10px var(--mono);display:flex;justify-content:space-between;gap:15px}
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:75px 0 65px;gap:35px}.terminal{max-width:540px}.about-grid{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.role{grid-template-columns:1fr;gap:8px}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:580px){.links{display:none;position:absolute;top:71px;left:0;right:0;background:#0b1422;padding:20px 22px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.skills,.projects,.learning{grid-template-columns:1fr}.section-head{display:block}.section-note{display:block;margin-top:10px}.hero{min-height:0}.lead{font-size:15px}.contact{padding:25px}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="wrap navin">
+    <a class="brand" href="#home">ADITYA<span>.</span></a>
+    <nav class="links" id="navlinks"><a href="#about">ABOUT</a><a href="#experience">EXPERIENCE</a><a href="#skills">SKILLS</a><a href="#projects">LABS & PROJECTS</a><a href="#contact">CONTACT</a></nav>
+    <button class="menu" id="menubtn" aria-label="Toggle navigation">MENU</button>
+  </div></header>
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Cybersecurity · Network Security · Technical Support</div>
+        <h1>Building a more<br><span class="gradient">secure digital</span><br>world.</h1>
+        <p class="lead">I'm <strong>Aditya Kumar</strong> — a technology professional with enterprise cybersecurity support experience at Check Point Software Technologies, developing deeper expertise in network security, threat analysis and security engineering.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↘</a><a class="btn" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="terminal" aria-label="Terminal-style profile card">
+        <div class="termbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="termname">aditya@security-lab:~</span></div>
+        <div class="termcontent">
+          <div><span class="prompt">$</span> whoami</div><div class="value">Aditya Kumar</div>
+          <div><span class="prompt">$</span> current_role</div><div class="value">TAC Account Specialist</div>
+          <div><span class="prompt">$</span> focus --areas</div><div class="value">Network Security</div><div class="value">Cybersecurity Operations</div><div class="value">Threat Analysis</div>
+          <div><span class="prompt">$</span> mission</div><div class="value">Learn. Build. Secure.</div>
+          <div><span class="prompt">$</span> <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about"><div class="wrap reveal">
+      <div class="section-head"><div><div class="kicker">01 / About</div><h2>Curiosity backed by experience.</h2></div><span class="section-note">PROFILE.SYS</span></div>
+      <div class="about-grid">
+        <div class="panel"><p>I hold a B.Tech in Computer Science and Technology and have worked in customer-facing technical support roles across enterprise technology environments.</p><p>At Check Point, I work with customer accounts, security products and licensing workflows, collaborating on complex cases that require structured troubleshooting, product knowledge and attention to detail.</p><p>Alongside my professional role, I'm building hands-on cybersecurity skills through practical labs and focused study — with a long-term goal of moving into cybersecurity or network security engineering.</p></div>
+        <div class="stats">
+          <div class="stat"><strong>250+</strong><span>Tickets handled / month</span></div>
+          <div class="stat"><strong>96%</strong><span>SLA compliance</span></div>
+          <div class="stat"><strong>90%</strong><span>On-time resolution</span></div>
+          <div class="stat"><strong>2,500+</strong><span>Complex licensing escalations</span></div>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="experience"><div class="wrap reveal">
+      <div class="section-head"><div><div class="kicker">02 / Experience</div><h2>Professional journey.</h2></div><span class="section-note">CAREER.LOG</span></div>
+      <div class="timeline">
+        <article class="role"><div class="date">JUN 2025 — PRESENT</div><div><h3>TAC Account Specialist</h3><div class="company">Check Point Software Technologies</div><ul><li>Support customer account, asset, user and data-related requests across security product environments.</li><li>Work with licensing for appliances, gateways, cloud, Quantum Spark and Maestro product families.</li><li>Navigate SmartConsole, Gaia Portal and Infinity Portal while coordinating support-centre troubleshooting.</li><li>Perform transaction-based operational tasks using SAP systems.</li><li>Handle approximately 250 tickets per month, maintaining 96% SLA compliance and 90% on-time resolution.</li></ul></div></article>
+        <article class="role"><div class="date">JUL 2024 — JUN 2025</div><div><h3>Customer Support Associate</h3><div class="company">OneAdvanced</div><ul><li>Delivered customer support in an enterprise technology environment.</li><li>Built a foundation in issue triage, customer communication and structured problem resolution.</li></ul></div></article>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="wrap reveal">
+      <div class="section-head"><div><div class="kicker">03 / Technical toolkit</div><h2>Skills in development.</h2></div><span class="section-note">TOOLKIT.JSON</span></div>
+      <div class="skills">
+        <div class="skill"><div class="ico">01 //</div><h3>Network & Infrastructure</h3><div class="tags"><span class="tag">Networking fundamentals</span><span class="tag">TCP/IP</span><span class="tag">Ports & protocols</span><span class="tag">Port scanning</span></div></div>
+        <div class="skill"><div class="ico">02 //</div><h3>Security Platforms</h3><div class="tags"><span class="tag">Check Point</span><span class="tag">SmartConsole</span><span class="tag">Gaia Portal</span><span class="tag">Quantum Spark</span><span class="tag">Maestro</span></div></div>
+        <div class="skill"><div class="ico">03 //</div><h3>Security Analysis</h3><div class="tags"><span class="tag">Phishing analysis</span><span class="tag">Malicious URLs</span><span class="tag">SQL injection</span><span class="tag">Blind SQLi</span></div></div>
+        <div class="skill"><div class="ico">04 //</div><h3>Security Tools</h3><div class="tags"><span class="tag">Wireshark</span><span class="tag">TCPDump</span><span class="tag">Snort</span><span class="tag">Linux</span></div></div>
+        <div class="skill"><div class="ico">05 //</div><h3>Identity & Cryptography</h3><div class="tags"><span class="tag">IAM</span><span class="tag">SSO</span><span class="tag">SAML</span><span class="tag">OAuth 2.0</span><span class="tag">OIDC</span><span class="tag">RSA</span><span class="tag">MD5</span></div></div>
+        <div class="skill"><div class="ico">06 //</div><h3>Technical Operations</h3><div class="tags"><span class="tag">Troubleshooting</span><span class="tag">Ticket management</span><span class="tag">Customer support</span><span class="tag">SAP operations</span></div></div>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="wrap reveal">
+      <div class="section-head"><div><div class="kicker">04 / Practical learning</div><h2>Labs & security exercises.</h2></div><span class="section-note">LAB_NOTES.md</span></div>
+      <div class="projects">
+        <article class="project"><div class="project-top"><span>NETWORK SECURITY</span><span>LAB_01</span></div><h3>Network reconnaissance & port scanning</h3><p>Practised port scanning and service discovery to understand exposed services, network attack surfaces and the importance of reducing unnecessary exposure.</p><div class="tags"><span class="tag">Port scanning</span><span class="tag">Networking</span></div></article>
+        <article class="project"><div class="project-top"><span>WEB APPLICATION SECURITY</span><span>LAB_02</span></div><h3>SQL injection testing</h3><p>Explored SQL injection and blind SQL injection concepts in controlled training environments, focusing on how input handling can create application security weaknesses.</p><div class="tags"><span class="tag">SQLi</span><span class="tag">Web security</span></div></article>
+        <article class="project"><div class="project-top"><span>BLUE TEAM</span><span>LAB_03</span></div><h3>Packet analysis & network forensics</h3><p>Used Wireshark and TCPDump in practical exercises to inspect network traffic, investigate suspicious activity and understand evidence from packet captures.</p><div class="tags"><span class="tag">Wireshark</span><span class="tag">TCPDump</span><span class="tag">Forensics</span></div></article>
+        <article class="project"><div class="project-top"><span>THREAT DETECTION</span><span>LAB_04</span></div><h3>Phishing analysis & IDS rules</h3><p>Analysed phishing emails, suspicious URLs and attachments, and practised writing Snort rules to understand signature-based network intrusion detection.</p><div class="tags"><span class="tag">Phishing</span><span class="tag">Snort</span><span class="tag">Threat analysis</span></div></article>
+        <article class="project"><div class="project-top"><span>CRYPTOGRAPHY</span><span>LAB_05</span></div><h3>RSA encryption & file integrity</h3><p>Practised public/private key concepts, RSA encryption and decryption, and hashing for understanding confidentiality and integrity verification.</p><div class="tags"><span class="tag">RSA</span><span class="tag">Hashing</span><span class="tag">MD5</span></div></article>
+        <article class="project"><div class="project-top"><span>IDENTITY SECURITY</span><span>LAB_06</span></div><h3>Identity, federation & SSO fundamentals</h3><p>Studied identity lifecycle, authentication and federation concepts, including how SAML, OAuth 2.0 and OpenID Connect support modern identity systems.</p><div class="tags"><span class="tag">IAM</span><span class="tag">SAML</span><span class="tag">OAuth 2.0</span><span class="tag">OIDC</span></div></article>
+      </div>
+    </div></section>
+
+    <section id="learning"><div class="wrap reveal">
+      <div class="section-head"><div><div class="kicker">05 / Education & learning</div><h2>Foundation and continuous learning.</h2></div><span class="section-note">LEARNING.PATH</span></div>
+      <div class="learning">
+        <div class="learn"><strong>B.Tech — Computer Science and Technology</strong><span>Institution and graduation year to be added</span></div>
+        <div class="learn"><strong>Cybersecurity: From Beginner to Expert</strong><span>Udemy · Completed · Includes practical labs</span></div>
+      </div>
+      <p style="color:var(--muted);font-size:12px;margin-top:16px">Certifications can be added here once earned. Training courses are listed separately from professional certifications.</p>
+    </div></section>
+
+    <section id="contact"><div class="wrap reveal">
+      <div class="contact"><div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>Open to learning, collaboration and cybersecurity opportunities.</p></div>
+        <div class="contact-links"><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+      </div>
+    </div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> ADITYA KUMAR · BUILT WITH PURPOSE</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menu = document.getElementById('menubtn'), nav = document.getElementById('navlinks');
+    menu.addEventListener('click',()=>nav.classList.toggle('open'));
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+    const observer = new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
